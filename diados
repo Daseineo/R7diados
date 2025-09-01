@@ -1,0 +1,18 @@
+// Solicitar datos al usuario
+const nombre = prompt("¿Cuál es tu nombre?");
+const edad = prompt("¿Cuántos años tienes?");
+const lenguaje = prompt("¿Qué lenguaje estás aprendiendo?");
+
+// Almacenar en un objeto (más organizado)
+const usuario = {
+    nombre: nombre,
+    edad: edad,
+    lenguaje: lenguaje
+};
+
+// Crear el mensaje accediendo por propiedades
+const mensaje = `Hola ${usuario.nombre}, tienes ${usuario.edad} años y ya estás aprendiendo ${usuario.lenguaje}!`;
+
+// Mostrar en consola
+console.log(mensaje);
+console.log("Objeto completo:", usuario);
